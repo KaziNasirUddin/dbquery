@@ -1,0 +1,16 @@
+[project]
+name = 'dbquery'
+version = '1.0.0'
+description = 'A friendly MySQL query runner for the command line'
+requires-python = '>=3.11'
+dependencies = [
+'click>=8.1',
+'rich>=13.0',
+'mysql-connector-python>=8.3',
+'python-dotenv>=1.0',
+]
+[project.scripts]
+dbq = 'dbquery.cli:cli' # Now 'dbq' runs dbquery/cli.py:cli()
+[build-system]
+requires = ['setuptools>=68']
+build-backend = 'setuptools.build_meta'
